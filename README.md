@@ -3,7 +3,7 @@
 «Palestra di logica»: la pagina per scegliere tra le suite di web app didattiche di logica per la scuola media
 (oggi Logica Lab, Labirinti e Circuiti).
 
-Indirizzo previsto: https://prof-pedrelli.github.io/suite-dashboard/
+Indirizzo: https://prof-pedrelli.github.io/suite-dashboard/
 
 ## Come è fatta
 - HTML e JavaScript classici, senza build.
