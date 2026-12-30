@@ -14,18 +14,18 @@ LogicaLab.apps = [
     id: 'logica-lab', gruppo: 'suite', livello: 1,
     title: 'Logica Lab', icon: '🧠',
     description: 'Star Battle, Hashi e Sudoku: trova gli errori, completa gli schemi, scopri le prime mosse.',
-    path: 'https://prof-pedrelli.github.io/logica-lab/', status: 'ready'
+    path: 'https://macipensi.github.io/logica-lab/', status: 'ready'
   },
   {
     id: 'labirinti', gruppo: 'suite', livello: 2,
     title: 'Labirinti', icon: '🌀',
     description: 'Trova la strada, guida un robot, disegna mappe e costruisci labirinti.',
-    path: 'https://prof-pedrelli.github.io/labirinti/', status: 'ready'
+    path: 'https://macipensi.github.io/labirinti/', status: 'ready'
   },
   {
     id: 'circuiti', gruppo: 'suite', livello: 3,
     title: 'Circuiti (in costruzione)', icon: '⚡',
     description: 'Scopri come si collegano i componenti su una breadboard. Per ora ci sono 2 app, le altre arriveranno.',
-    path: 'https://prof-pedrelli.github.io/circuiti/', status: 'ready'
+    path: 'https://macipensi.github.io/circuiti/', status: 'ready'
   }
 ];
