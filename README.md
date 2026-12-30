@@ -3,12 +3,12 @@
 «Palestra di logica»: la pagina per scegliere tra le suite di web app didattiche di logica per la scuola media
 (oggi Logica Lab, Labirinti e Circuiti).
 
-Indirizzo: https://prof-pedrelli.github.io/suite-dashboard/
+Indirizzo: https://macipensi.github.io/suite-dashboard/
 
 ## Come è fatta
 - HTML e JavaScript classici, senza build.
-- L'aspetto e i tasselli sono quelli della home del [nucleo](https://github.com/prof-pedrelli/nucleo), caricata da
-  `https://prof-pedrelli.github.io/nucleo/v1/` e mai copiata.
+- L'aspetto e i tasselli sono quelli della home del [nucleo](https://github.com/macipensi/nucleo), caricata da
+  `https://macipensi.github.io/nucleo/v1/` e mai copiata.
 
 | File | Contenuto |
 |---|---|

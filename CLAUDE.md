@@ -26,7 +26,7 @@ Pagina per scegliere tra le suite (repo pubblico). Leggi prima il `README.md`.
 ## Attenzione
 - `suite.js` va caricato prima degli script del nucleo: senza, la home usa la chiave di Logica Lab.
 - Dalla home di ogni suite si torna alla dashboard con «Tutte le suite», aggiunto da `home.js` del nucleo.
-- La chiave `dashboard` e l'indirizzo https://prof-pedrelli.github.io/suite-dashboard/ non vanno cambiati senza avvisare il MetaProgetto:
+- La chiave `dashboard` e l'indirizzo https://macipensi.github.io/suite-dashboard/ non vanno cambiati senza avvisare il MetaProgetto:
   il nucleo usa la prima per non mostrare «Tutte le suite» qui e il secondo come destinazione. Prima si avvisa il MetaProgetto, poi si chiede
   la modifica al nucleo.
 - `nucleo/strumenti/prova.js` apre anche la dashboard e ne lancia i test; non vede i difetti grafici.
