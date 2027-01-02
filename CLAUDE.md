@@ -32,4 +32,4 @@ Pagina per scegliere tra le suite (repo pubblico). Leggi prima il `README.md`.
 - `nucleo/strumenti/prova.js` apre anche la dashboard e ne lancia i test; non vede i difetti grafici.
 - Non provati: PC di scuola, touchpad, tocco reale.
 
-Comunicazione e lavoro tra progetti: segui metaprogetto01/comunicazione.md (privato). Se non hai quel repo, dillo a prof.
+Regole comuni in metaprogetto01/regole/: segui comunicazione.md e git.md; leggi com_main.md e git_main.md per sapere come lavora il MetaProgetto, che soltanto li applica. Se non hai quel repo, dillo a prof.
